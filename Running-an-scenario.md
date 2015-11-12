@@ -1,5 +1,3 @@
-## Running an scenario
-
 In order to run the ABNOController implementation, there are a set of pre-requites:
 * A PCE has to be running and listening before the ABNO Controller is started. Otherwise, if there isn't a PCE listening for new sessions, the controller will shut down. Please read the [netphony-pce](https://github.com/telefonicaid/netphony-pce) project to see how to configure it.
 * To start ABNOController it is required to configure an .xml file with the ABNO parameters, as it shows in the next figure:
