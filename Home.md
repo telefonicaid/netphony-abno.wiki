@@ -7,6 +7,7 @@ All the repositories follow the same structure:
 - LICENSE file
 - VERSION: version of the source code
 - CHANGELOG: track of the changes
+
 All the repositories can be compiled with the assistance of the maven tool. See [maven website](https://maven.apache.org/) for more details on how to use maven. There are two branches, the master branch that contains the stable code, updated to the latest release, and the development branch, which includes all latest developments. There is a tag per release that contains a pointer to the commit of the release.
 
 ## How to contribute
@@ -26,7 +27,20 @@ The Telefonica Netphony is split in some libraries in other to facilitate the in
 
 ## ABNO installation
 
-This repository contains a reference implementation of the ABNO controller. In order to run the ABNOController implementation, there are a set of pre-requites:
-* A PCE has to be running and listening before the ABNO Controller is started. Otherwise, if there isn't a PCE listening for new sessions, the controller will shut down.
+This repository contains a reference implementation of the ABNO controller. ABNO uses the following folder structure:
+![ABNO Folders](https://cloud.githubusercontent.com/assets/4171978/11126894/8d76c2a2-8971-11e5-8337-9756aba6c2b9.png)
+
+In order to run the ABNOController implementation, there are a set of pre-requites:
+* A PCE has to be running and listening before the ABNO Controller is started. Otherwise, if there isn't a PCE listening for new sessions, the controller will shut down. Please read the [netphony-pce](https://github.com/telefonicaid/netphony-pce) project to see how to configure it.
 * To start ABNOController it is required to configure an .xml file with the ABNO parameters, as it shows in the next figure:
-![ABNO Module](https://cloud.githubusercontent.com/assets/4171978/11126894/8d76c2a2-8971-11e5-8337-9756aba6c2b9.png)
+![ABNO XML](https://cloud.githubusercontent.com/assets/4171978/11126970/e6b1ebb2-8971-11e5-8379-585a19c5d12f.png)
+
+To start the ABNOController run next command (assuming ABNO.jar packages the library classes):
+``` haxe
+java -cp ABNO.jar:rest_of_libraries_jars es.tid.abno.modules.ABNOController ABNOConfiguration.xml -Dname=ABNOController
+```
+
+Create an LSP throw ABNO Controller:
+
+curl localhost:4445?Operation_Type=L0ProvisioningWF&Source_Node=192.168.1.1&Destination_Node=192.168.1.3&Operation=add&ID_Operation=1234&Bandwidth=30000'
+
