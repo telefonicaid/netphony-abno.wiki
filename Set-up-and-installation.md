@@ -20,11 +20,11 @@ Once the clone is done, we log in in the new VM. The user pass combination is ti
 
 If it’s necessary modify one or some files, we can use some programs as filezilla or WinSCP to do it.
 We select New Site
-```File protocol: SFTP
-    Host name: pceserver		Port number: 22
-    User name: tid		Password: tid
-    Login
-```
+File protocol: SFTP
+Host name: pceserver		Port number: 22
+User name: tid		Password: tid
+Login
+
 
 As we see in the picture below, we can access any file from the virtual machine and therefore modify, delete or create a new one. 
 ![emulator-sftp](https://cloud.githubusercontent.com/assets/4171978/13671430/359327f8-e6d0-11e5-98ac-ab9fb4384466.png)
