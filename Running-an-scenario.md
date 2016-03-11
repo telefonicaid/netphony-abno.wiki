@@ -3,13 +3,13 @@ After [installation and set up](https://github.com/telefonicaid/netphony-abno/wi
 #Execution 
 In PCEServer we can execute the command below to run scenario. We should be stay in /home/tid/ABNO location. 
 
-``./restart_abno.sh “Orchestrator_scenario” “Domain_scenario” ``
+```./restart_abno.sh “Orchestrator_scenario” “Domain_scenario” ```
 
 * “Orchestrator_scenario” should be stay locate in /home/tid/ABNO/scenarios/“Orchestrator_scenario” 
 * “Domain_scenario” should be stay locate in /home/tid/scenarios/“Domain_scenario” 
 
 For example the VM includes some scenarios to test.
-``./restart_abno.sh IdealistAudit TriangleSSON ``
+```./restart_abno.sh IdealistAudit TriangleSSON ```
 
 Via these scripts the processes in TN nodes are launched, although you should be specify its IP Addresses in xml file configuration like we explain below.  
 
