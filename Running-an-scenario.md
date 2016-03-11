@@ -17,8 +17,7 @@ Via these scripts the processes in TN nodes are launched, although you should be
 
 ###Orchestrator_scenario 
 This folder contains the configuration .xml file of ABNO, as it shows in the next figure:
-![ABNO XML](https://cloud.githubusercontent.com/assets/4171978/11126970/e6b1ebb2-8971-11e5-8379-585a19c5d12f.png)
-
+<img src="https://cloud.githubusercontent.com/assets/4171978/11126970/e6b1ebb2-8971-11e5-8379-585a19c5d12f.png" width="500">
 ###Domain_scenario 
 This scenario should have three subfolders, gui, nodeConfig and pce. 
 
