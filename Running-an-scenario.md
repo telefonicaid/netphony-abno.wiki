@@ -1,4 +1,4 @@
-After [installation and set up](https://github.com/telefonicaid/netphony-abno/wiki/1.-Set-up-and-installation) both VM (PCEServer and TransportNode) we can follow the execution instructions:
+After [install and set up](https://github.com/telefonicaid/netphony-abno/wiki/1.-Set-up-and-installation) both VM (PCEServer and TransportNode) we can follow the execution instructions:
 
 #Execution 
 In PCEServer we can execute the command below to run scenario. We should be stay in /home/tid/ABNO location. 
