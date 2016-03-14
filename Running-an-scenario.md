@@ -17,7 +17,38 @@ Via these scripts the processes in TN nodes are launched, although you should be
 
 ###Orchestrator_scenario 
 This folder contains the configuration .xml file of ABNO, as it shows in the next figure:
-<img src="https://cloud.githubusercontent.com/assets/4171978/11126970/e6b1ebb2-8971-11e5-8379-585a19c5d12f.png" width="500">
+<!--img src="https://cloud.githubusercontent.com/assets/4171978/11126970/e6b1ebb2-8971-11e5-8379-585a19c5d12f.png" width="500"-->
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+    <TMAddress>localhost</TMAddress>
+	<TMPort>1239</TMPort>
+	<ABNOPort>4445</ABNOPort>
+	<PCEPPortPM>4444</PCEPPortPM>
+	<PMAddress>localhost</PMAddress>
+	<ABNOMode>4</ABNOMode>
+	<VNTMPort>4190</VNTMPort>
+	<VNTMParameters>localhost</VNTMParameters>
+	<VNTMAddress>localhost</VNTMAddress>
+	<PCEParameterslist>
+		<PCEParameters>
+			<PCEMode>2</PCEMode>
+			<PCEPort>4189</PCEPort>
+			<PCEAddress>192.168.1.200</PCEAddress>
+			<Policy>
+			    <WFName>L0ProvisioningWF</WFName>
+				<MediaChannel>	
+					<OFCode>60000</OFCode>
+				</MediaChannel>
+				<L0PCECapabilities>
+					<Instantiation>true</Instantiation>
+				</L0PCECapabilities>
+			</Policy>
+		</PCEParameters>
+	</PCEParameterslist>	
+</config>
+```
+
 ###Domain_scenario 
 This scenario should have three subfolders, gui, nodeConfig and pce. 
 
