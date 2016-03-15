@@ -70,6 +70,10 @@ java -cp ABNO.jar:rest_of_libraries_jars es.tid.abno.modules.ABNOController ABNO
 
 #Create an LSP throw ABNO Controller
 
-```
+<!--comment
 curl localhost:4445?Operation_Type=L0ProvisioningWF&Source_Node=192.168.1.1&Destination_Node=192.168.1.3&Operation=add&ID_Operation=1234&Bandwidth=30000'
+-->
 ```
+curl -X POST -H "Content-type:application/json" -u admin:pswd1 http://127.0.0.1:4445/restconf/config/calls/call/1/ -d '{"callId":"1","aEnd":{"routerId":"192.168.1.1","interfaceId":"1","endpointId":"TN1_1"},"zEnd":{"routerId":"192.168.1.3","interfaceId":"2","endpointId":"TN2_2"},"trafficParams":{"latency":100,"reservedBandwidth":107.1},"transportLayer":{"layer":"ethernet", "direction":"bidir"}}'
+```
+See [COP examples page](https://github.com/ict-strauss/COP/tree/master/examples) for more details.
